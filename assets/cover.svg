@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img">
+<defs>
+<linearGradient id="bgT10" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#070A0E"/>
+  <stop offset="0.55" stop-color="#0B0F14"/>
+  <stop offset="1" stop-color="#0D1A2B"/>
+</linearGradient>
+<linearGradient id="accT10" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#3B82F6"/>
+  <stop offset="0.5" stop-color="#22D3EE"/>
+  <stop offset="1" stop-color="#8B5CF6"/>
+</linearGradient>
+<linearGradient id="nameT10" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#FFFFFF"/>
+  <stop offset="0.6" stop-color="#DCEEFB"/>
+  <stop offset="1" stop-color="#22D3EE"/>
+</linearGradient>
+<radialGradient id="glowT10" cx="0.5" cy="0.5" r="0.5">
+  <stop offset="0" stop-color="#22D3EE" stop-opacity="0.30"/>
+  <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+</radialGradient>
+<pattern id="gridT10" width="40" height="40" patternUnits="userSpaceOnUse">
+  <path d="M40 0H0V40" fill="none" stroke="#182430" stroke-width="1"/>
+</pattern>
+</defs>
+<rect width="1200" height="600" fill="url(#bgT10)"/>
+<rect width="1200" height="600" fill="url(#gridT10)" opacity="0.5"/>
+<ellipse cx="990" cy="150" rx="380" ry="300" fill="url(#glowT10)" opacity="0.8"/>
+<rect x="0" y="0" width="4" height="600" fill="url(#accT10)" opacity="0.9"/>
+<text x="64" y="96" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#22D3EE" font-weight="700" letter-spacing="3.2" text-anchor="start" opacity="0.9">PROJECT 10</text>
+<text x="62" y="158" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="54" fill="#E6EDF3" font-weight="700" letter-spacing="1.2" text-anchor="start" opacity="1.0">AI &amp; ML</text>
+<text x="62" y="220" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="54" fill="#E6EDF3" font-weight="700" letter-spacing="1.2" text-anchor="start" opacity="1.0">Experiments</text>
+<rect x="64" y="258" width="300" height="2" fill="url(#accT10)"/>
+<text x="64" y="302" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#8FA3B8" font-weight="400" letter-spacing="0.2" text-anchor="start" opacity="1.0">Data handling · models · honest evaluation</text>
+<rect x="64" y="504" width="68" height="28" rx="14" fill="#111821" stroke="#1E2C3A" stroke-width="1"/>
+<text x="98.0" y="523" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#22D3EE" font-weight="600" letter-spacing="1.3" text-anchor="middle" opacity="1.0">PYTHON</text>
+<rect x="144.0" y="504" width="116" height="28" rx="14" fill="#111821" stroke="#1E2C3A" stroke-width="1"/>
+<text x="202.0" y="523" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#22D3EE" font-weight="600" letter-spacing="1.3" text-anchor="middle" opacity="1.0">SCIKIT-LEARN</text>
+<rect x="272.0" y="504" width="36" height="28" rx="14" fill="#111821" stroke="#1E2C3A" stroke-width="1"/>
+<text x="290.0" y="523" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#22D3EE" font-weight="600" letter-spacing="1.3" text-anchor="middle" opacity="1.0">ML</text>
+<text x="64" y="566" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#5C6E80" font-weight="400" letter-spacing="1.6" text-anchor="start" opacity="1.0">mepranjal7</text>
+<rect x="620" y="120" width="520" height="380" rx="16" fill="#070A0E" opacity="0.55" stroke="#1E2C3A"/><g transform="translate(620,120)"><circle cx="200" cy="250" r="11" fill="#070A0E" stroke="#22D3EE" stroke-width="1.4" opacity="0.8"/><circle cx="330" cy="200" r="11" fill="#070A0E" stroke="#3B82F6" stroke-width="1.4" opacity="0.8"/><circle cx="330" cy="300" r="11" fill="#070A0E" stroke="#3B82F6" stroke-width="1.4" opacity="0.8"/><circle cx="230" cy="250" r="11" fill="#070A0E" stroke="#22D3EE" stroke-width="1.4" opacity="0.8"/><circle cx="360" cy="200" r="11" fill="#070A0E" stroke="#3B82F6" stroke-width="1.4" opacity="0.8"/><circle cx="360" cy="300" r="11" fill="#070A0E" stroke="#3B82F6" stroke-width="1.4" opacity="0.8"/><circle cx="260" cy="250" r="11" fill="#070A0E" stroke="#22D3EE" stroke-width="1.4" opacity="0.8"/><circle cx="390" cy="200" r="11" fill="#070A0E" stroke="#3B82F6" stroke-width="1.4" opacity="0.8"/><circle cx="390" cy="300" r="11" fill="#070A0E" stroke="#3B82F6" stroke-width="1.4" opacity="0.8"/><circle cx="290" cy="250" r="11" fill="#070A0E" stroke="#22D3EE" stroke-width="1.4" opacity="0.8"/><circle cx="420" cy="200" r="11" fill="#070A0E" stroke="#3B82F6" stroke-width="1.4" opacity="0.8"/><circle cx="420" cy="300" r="11" fill="#070A0E" stroke="#3B82F6" stroke-width="1.4" opacity="0.8"/><path d="M211 250 L319 200" stroke="#22D3EE" stroke-width="0.7" opacity="0.16"/><path d="M211 250 L349 300" stroke="#22D3EE" stroke-width="0.7" opacity="0.16"/><path d="M211 250 L379 200" stroke="#22D3EE" stroke-width="0.7" opacity="0.16"/><path d="M211 250 L409 300" stroke="#22D3EE" stroke-width="0.7" opacity="0.16"/><path d="M241 250 L319 200" stroke="#22D3EE" stroke-width="0.7" opacity="0.16"/><path d="M241 250 L349 300" stroke="#22D3EE" stroke-width="0.7" opacity="0.16"/><path d="M241 250 L379 200" stroke="#22D3EE" stroke-width="0.7" opacity="0.16"/><path d="M241 250 L409 300" stroke="#22D3EE" stroke-width="0.7" opacity="0.16"/><path d="M271 250 L319 200" stroke="#22D3EE" stroke-width="0.7" opacity="0.16"/><path d="M271 250 L349 300" stroke="#22D3EE" stroke-width="0.7" opacity="0.16"/><path d="M271 250 L379 200" stroke="#22D3EE" stroke-width="0.7" opacity="0.16"/><path d="M271 250 L409 300" stroke="#22D3EE" stroke-width="0.7" opacity="0.16"/><path d="M301 250 L319 200" stroke="#22D3EE" stroke-width="0.7" opacity="0.16"/><path d="M301 250 L349 300" stroke="#22D3EE" stroke-width="0.7" opacity="0.16"/><path d="M301 250 L379 200" stroke="#22D3EE" stroke-width="0.7" opacity="0.16"/><path d="M301 250 L409 300" stroke="#22D3EE" stroke-width="0.7" opacity="0.16"/><circle cx="470" cy="240" r="10" fill="#070A0E" stroke="#8B5CF6" stroke-width="1.4" opacity="0.8"/><path d="M341 200 L458 240" stroke="#8B5CF6" stroke-width="0.7" opacity="0.18"/><circle cx="500" cy="260" r="10" fill="#070A0E" stroke="#8B5CF6" stroke-width="1.4" opacity="0.8"/><path d="M371 200 L458 260" stroke="#8B5CF6" stroke-width="0.7" opacity="0.18"/><circle cx="470" cy="280" r="10" fill="#070A0E" stroke="#8B5CF6" stroke-width="1.4" opacity="0.8"/><path d="M401 200 L458 280" stroke="#8B5CF6" stroke-width="0.7" opacity="0.18"/><circle cx="500" cy="300" r="10" fill="#070A0E" stroke="#8B5CF6" stroke-width="1.4" opacity="0.8"/><path d="M431 200 L458 300" stroke="#8B5CF6" stroke-width="0.7" opacity="0.18"/><rect x="160" y="120" width="380" height="250" rx="8" fill="none" stroke="#1E2C3A"/><text x="160" y="410" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5C6E80">DATA → FEATURES → MODEL → METRIC</text><text x="470" y="470" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#5C6E80"></text></g>
+<rect x="0" y="597" width="1200" height="3" fill="url(#accT10)" opacity="0.7"/>
+</svg>

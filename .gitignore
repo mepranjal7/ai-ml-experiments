@@ -1,0 +1,53 @@
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/
+
+# Arduino
+build/
+*.hex
+*.elf
+*.bin
+
+# KiCad
+*.kicad_prl
+*-backups/
+fp-info-cache
+*.bak
+*.kicad_sch-bak
+_autosave-*
+
+# Gerber output
+gerber/*.zip
+*.gbrjob
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Trained model binaries (regenerate with src/train_baseline.py)
+models/*.joblib
+models/*.pkl
+
+# Data and secrets
+.env
+.env.*
+*.local
+data/raw/
+!data/raw/.gitkeep
+
+# OS and editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+*.swp
+
+# Large local output
+*.pdf
+!documentation/**/*.pdf
